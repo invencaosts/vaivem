@@ -1,0 +1,1 @@
+ALTER TABLE "lojas" DROP COLUMN "exige_codigo";
